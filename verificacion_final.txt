@@ -1,0 +1,25 @@
+MATLAB R2026b (26.2), PCWIN64. Cotejo de la entrega final. 7200 s, 16 pares, 20 semillas por lectura.
+PASS con_cola: 320 claves únicas por conjunto. Demora, colas finales, ciclos y colapso coinciden. Diferencia máxima de demora CSV = 0.
+  PASS SHA-256 con_cola/corridas.csv 29424e1963957fda81a6c5ac4515dd403c4493cc8b7fdb2bd820f62f7e78f3c3
+  PASS SHA-256 con_cola/resumen_por_fila.csv e2d6c9b848395db4881f75d1b2c06a10acdaf4de0ac25878e1d5785fe1dda14f
+  PASS SHA-256 con_cola/ciclos_detalle.csv 09ae40fe4d87d970228023e86eedfc97f56f738fc3c5f87a367bcce56111b31d
+  PASS SHA-256 con_cola/fases_detalle.csv a8d7659f73e7085509dff1a0a9bb2e3add3355eb83fc638085cb2865c9bd96fd
+  PASS SHA-256 con_cola/intervenciones_detalle.csv b80e4a8867c32e27c2773cd85067a385759ca2528f3987d1d223889d7c3a364a
+  PASS SHA-256 con_cola/ablacion_media.csv b7d8167e7116a497b9e8a467a3f27717ef8182c70120c766c53dbddd3be8d76b
+  PASS SHA-256 con_cola/ablacion_colapsos.csv 123cbab906587395d846f58c6f748d90ac3e2a70d1bb58a827a419c730c9f3cf
+PASS con_cola: resumen v7 y resumen auxiliar, y estadísticos descriptivos recalculados desde CSV.
+PASS sin_cola: 320 claves únicas por conjunto. Demora, colas finales, ciclos y colapso coinciden. Diferencia máxima de demora CSV = 0.
+  PASS SHA-256 sin_cola/corridas.csv e8b55f7242c79fbbbffaf853792d1f968101533de8c028127544ae9b296858b8
+  PASS SHA-256 sin_cola/resumen_por_fila.csv 20ffd6ac1bf3b2552899959dffe62f9559289fd9317504cc2ce6f6964a6f29b3
+  PASS SHA-256 sin_cola/ciclos_detalle.csv 80b708db40d3c425f99d27bc9a731b01bcd35cf6e8f9f68718e53d6ebecc99c3
+  PASS SHA-256 sin_cola/fases_detalle.csv ea86e94a9065afc8ec6f22a7d7d2144418aed358a17e1aaee4996907bcd3ac86
+  PASS SHA-256 sin_cola/intervenciones_detalle.csv ae5b9fda743b0c2524e5e9e3c4929a39be853600948b13b7bf77390d5185df92
+  PASS SHA-256 sin_cola/ablacion_media.csv f49b726c523ec3ba92a65f8192728dc611a01a133df6124c09421a46e341cc64
+  PASS SHA-256 sin_cola/ablacion_colapsos.csv 062754434d9f04a0b621ed835aebf1d3fb926c479943cc72e2a190278de86b92
+PASS sin_cola: resumen v7 y resumen auxiliar, y estadísticos descriptivos recalculados desde CSV.
+PASS 25 reglas de los FIS frente al Apéndice de 1977, páginas 715–716.
+PASS 10 725 combinaciones de grados de salida, diferencia máxima 0 respecto de evalfis.
+PASS diferencias medias y medianas pareadas con tolerancia de 0,0015 s/veh por exportación CSV.
+PASS 16 pares de las columnas históricas de R2 y R3, pp. 708, 709 y 715 del artículo.
+PASS 320 corridas del ciclo fijo en v4 frente a los CSV entregados de v3.
+PASS integridad de los controladores, FIS y tblmf frente a los adjuntos.

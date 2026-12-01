@@ -1,0 +1,9 @@
+grupo,cola_roja,intervenciones,E_medio,frac_E_le_2
+pares_con_colapso,0-3,0,0,0
+pares_con_colapso,4-7,0,0,0
+pares_con_colapso,8-11,0,0,0
+pares_con_colapso,12+,0,0,0
+pares_sin_colapso,0-3,79102,3.99574,0.52981
+pares_sin_colapso,4-7,25826,4.34632,0.447805
+pares_sin_colapso,8-11,3514,5.40751,0.301651
+pares_sin_colapso,12+,3294,8.51366,0.0400729

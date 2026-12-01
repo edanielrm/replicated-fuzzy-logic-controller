@@ -1,0 +1,8 @@
+# Preserve the exact bytes of code and simulation evidence across platforms.
+*.m -text
+*.fis -text
+*.csv -text
+*.txt -text
+*.pdf binary
+*.png binary
+*.mat binary

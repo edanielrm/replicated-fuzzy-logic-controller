@@ -1,0 +1,9 @@
+config. actual
+umbral < 0.3
+umbral < 0.4
+umbral < 0.6
+umbral < 0.7
+umbral <= 0.5
+Q saturada en 16
+Q saturada en 24
+Q_incluye_cola = 0
