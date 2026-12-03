@@ -2,6 +2,8 @@
 
 Informe de Ramos y Tunco para el curso de Trabajo de Investigación. [Informe final](informe_Ramos_Tunco.pdf) y [respuesta a la última auditoría](respuesta_al_revisor.pdf).
 
+La documentación vigente está en [README.md](README.md), el registro final en [verificacion_final.txt](verificacion_final.txt) y las versiones de entrega en [versiones/](versiones/). [verificacion.txt](verificacion.txt) corresponde al cotejo del 29 de noviembre, y [historial/](historial/) conserva material de trabajo.
+
 ## Archivos de la entrega
 
 - **final/** contiene el ciclo fijo de Webster, el controlador difuso inicial, la función de pertenencia y los cinco FIS.
